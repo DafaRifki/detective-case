@@ -1,0 +1,113 @@
+
+{
+  "kasus": {
+    "id_kasus": "K001",
+    "nama_kasus": "Kehilangan HP di Area Kampus",
+    "kategori": "Kehilangan Barang",
+    "tanggal_laporan": "2026-12-20",
+    "lokasi": "Kantin Kampus",
+    "status": "Dalam Investigasi",
+    "deskripsi": "Seorang mahasiswa bernama Andi melaporkan kehilangan HP setelah beraktivitas di area kantin kampus."
+  },
+
+  "pelapor": {
+    "id_pelapor": "P001",
+    "nama": "Andi",
+    "nim": "12345678",
+    "program_studi": "Informatika",
+    "nomor_hp": "081234567890",
+    "email": "andi@example.com"
+  },
+
+  "barang_hilang": {
+    "id_barang": "B001",
+    "jenis": "Smartphone",
+    "merek": "Samsung",
+    "warna": "Hitam",
+    "ciri_khusus": "Menggunakan casing berwarna biru",
+    "status_barang": "Belum Ditemukan"
+  },
+
+  "kronologi": [
+    {
+      "id": "KRO001",
+      "waktu": "09:00",
+      "kejadian": "Andi tiba di kampus."
+    },
+    {
+      "id": "KRO002",
+      "waktu": "09:15",
+      "kejadian": "Andi duduk di kantin kampus."
+    },
+    {
+      "id": "KRO003",
+      "waktu": "09:25",
+      "kejadian": "Andi terakhir menggunakan HP."
+    },
+    {
+      "id": "KRO004",
+      "waktu": "09:35",
+      "kejadian": "Andi meninggalkan kantin."
+    },
+    {
+      "id": "KRO005",
+      "waktu": "09:45",
+      "kejadian": "Andi menyadari HP miliknya hilang."
+    },
+    {
+      "id": "KRO006",
+      "waktu": "10:00",
+      "kejadian": "Andi melaporkan kehilangan kepada petugas keamanan."
+    }
+  ],
+
+  "saksi": [
+    {
+      "id_saksi": "S001",
+      "nama": "Budi",
+      "keterangan": "Teman Andi yang berada di kantin."
+    },
+    {
+      "id_saksi": "S002",
+      "nama": "Rina",
+      "keterangan": "Mahasiswa yang berada di sekitar kantin."
+    },
+    {
+      "id_saksi": "S003",
+      "nama": "Dika",
+      "keterangan": "Petugas keamanan kampus."
+    }
+  ],
+
+  "barang_bukti": [
+    {
+      "id_bukti": "BB001",
+      "nama": "Rekaman CCTV",
+      "keterangan": "Rekaman area kantin yang diperoleh melalui petugas berwenang.",
+      "status": "Belum Diperiksa"
+    },
+    {
+      "id_bukti": "BB002",
+      "nama": "Informasi saksi",
+      "keterangan": "Keterangan dari orang yang berada di sekitar lokasi.",
+      "status": "Tercatat"
+    }
+  ],
+
+  "riwayat_aksi": [],
+
+  "notifikasi": [
+    {
+      "id_notifikasi": "N001",
+      "penerima": "Andi",
+      "pesan": "Laporan kehilangan HP Anda telah diterima.",
+      "status": "Terkirim"
+    }
+  ],
+
+  "hasil_investigasi": {
+    "status_barang": "Belum Ditemukan",
+    "status_kasus": "Dalam Investigasi",
+    "catatan": "Pengumpulan informasi masih berlangsung."
+  }
+}
