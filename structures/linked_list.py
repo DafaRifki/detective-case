@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 
 # LINKED LIST - KRONOLOGI KASUS DETEKTIF
 
@@ -76,3 +77,5 @@ while True:
 
     else:
         print("Pilihan tidak tersedia!")
+=======
+>>>>>>> Stashed changes
