@@ -30,12 +30,9 @@ class GraphInvestigasi:
             print(f"\n{kode}: {self.data[kode]}")
 
             for tujuan, keterangan in hubungan:
-                print(
-                    f"  -> {self.data[tujuan]} "
-                    f"({keterangan})"
-                )
+                print(f"  -> {self.data[tujuan]} ({keterangan})")
 
-    # Breadth First Search
+    # Breadth First Search (BFS)
     def bfs(self, mulai):
         if mulai not in self.graph:
             return []
@@ -51,11 +48,11 @@ class GraphInvestigasi:
             for tetangga, keterangan in self.graph[node]:
                 if tetangga not in dikunjungi:
                     dikunjungi.add(tetangga)
-                    antrian.append(tetangga)    
+                    antrian.append(tetangga)
 
         return hasil
 
-    # Depth First Search
+    # Depth First Search (DFS)
     def dfs(self, mulai):
         if mulai not in self.graph:
             return []
@@ -91,9 +88,7 @@ class GraphInvestigasi:
             for tetangga, keterangan in self.graph[node]:
                 if tetangga not in dikunjungi:
                     dikunjungi.add(tetangga)
-                    antrian.append(
-                        (tetangga, jalur + [tetangga])
-                    )
+                    antrian.append((tetangga, jalur + [tetangga]))
 
         return None
 
@@ -115,11 +110,7 @@ class GraphInvestigasi:
                 f"{self.data[kode]}: "
                 f"{len(hubungan)} hubungan"
             )
-
-
-
-from collections import deque
-
+            
     # Breadth First Search (BFS)
     def bfs(self, mulai):
         if mulai not in self.graph:
