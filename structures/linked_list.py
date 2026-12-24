@@ -1,5 +1,3 @@
-<<<<<<< Updated upstream
-
 # LINKED LIST - KRONOLOGI KASUS DETEKTIF
 
 class Node:
@@ -48,34 +46,3 @@ class LinkedList:
 
             temp = temp.next
             nomor += 1
-
-
-# PROGRAM LINKED LIST
-
-kronologi = LinkedList()
-
-while True:
-    print("\n=== MENU KRONOLOGI DETEKTIF ===")
-    print("1. Tambah Kronologi")
-    print("2. Lihat Kronologi")
-    print("3. Keluar")
-
-    pilihan = input("Pilih menu: ")
-
-    if pilihan == "1":
-        waktu = input("Masukkan waktu: ")
-        kejadian = input("Masukkan kejadian: ")
-
-        kronologi.tambah_kronologi(waktu, kejadian)
-
-    elif pilihan == "2":
-        kronologi.tampilkan_kronologi()
-
-    elif pilihan == "3":
-        print("Program selesai.")
-        break
-
-    else:
-        print("Pilihan tidak tersedia!")
-=======
->>>>>>> Stashed changes
