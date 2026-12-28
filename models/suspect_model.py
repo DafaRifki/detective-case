@@ -3,17 +3,17 @@ class SuspectModel:
 
     def __init__(self):
         # Dictionary data tersangka/terduga
-        self.data_tersangka = {}
+        self.data_terduga = {}
 
     # CREATE
     def tambah_tersangka(self, id_tersangka, nama,
                          identitas, keterangan, status):
 
-        if id_tersangka in self.data_tersangka:
+        if id_tersangka in self.data_terduga:
             print("ID sudah tersedia!")
             return False
 
-        self.data_tersangka[id_tersangka] = {
+        self.data_terduga[id_tersangka] = {
             "nama": nama,
             "identitas": identitas,
             "keterangan": keterangan,
@@ -27,35 +27,35 @@ class SuspectModel:
     def tampilkan_tersangka(self):
         print("\n=== DATA TERDUGA ===")
 
-        if not self.data_tersangka:
+        if not self.data_terduga:
             print("Belum ada data terduga.")
             return
 
-        for id_tersangka, data in self.data_tersangka.items():
+        for id_tersangka, data in self.data_terduga.items():
             print("\nID:", id_tersangka)
             for key, value in data.items():
                 print(f"{key}: {value}")
 
     # READ BY ID
     def cari_tersangka(self, id_tersangka):
-        return self.data_tersangka.get(id_tersangka)
+        return self.data_terduga.get(id_tersangka)
 
     # UPDATE
     def ubah_tersangka(self, id_tersangka, **data_baru):
-        if id_tersangka not in self.data_tersangka:
+        if id_tersangka not in self.data_terduga:
             print("Data tidak ditemukan.")
             return False
 
-        self.data_tersangka[id_tersangka].update(data_baru)
+        self.data_terduga[id_tersangka].update(data_baru)
         print("Data berhasil diperbarui.")
         return True
 
     # DELETE
     def hapus_tersangka(self, id_tersangka):
-        if id_tersangka not in self.data_tersangka:
+        if id_tersangka not in self.data_terduga:
             print("Data tidak ditemukan.")
             return False
 
-        del self.data_tersangka[id_tersangka]
+        del self.data_terduga[id_tersangka]
         print("Data berhasil dihapus.")
         return True
